@@ -1,0 +1,536 @@
+{
+  "Size": 108,
+  "Items": [
+    {
+      "count": 64,
+      "Slot": 0,
+      "id": "minecraft:coarse_dirt"
+    },
+    {
+      "count": 47,
+      "Slot": 6,
+      "id": "minecraft:white_wool"
+    },
+    {
+      "count": 1,
+      "Slot": 9,
+      "id": "minecraft:water_bucket"
+    },
+    {
+      "count": 25,
+      "Slot": 11,
+      "id": "minecraft:acacia_log"
+    },
+    {
+      "count": 56,
+      "Slot": 14,
+      "id": "minecraft:stone"
+    },
+    {
+      "count": 22,
+      "Slot": 15,
+      "id": "minecraft:mossy_cobblestone"
+    },
+    {
+      "count": 2,
+      "Slot": 18,
+      "id": "minecraft:jungle_planks"
+    },
+    {
+      "count": 64,
+      "Slot": 20,
+      "id": "minecraft:coal"
+    },
+    {
+      "count": 64,
+      "Slot": 21,
+      "id": "minecraft:coal"
+    },
+    {
+      "count": 64,
+      "Slot": 22,
+      "id": "minecraft:coal"
+    },
+    {
+      "count": 64,
+      "Slot": 23,
+      "id": "minecraft:coal"
+    },
+    {
+      "count": 64,
+      "Slot": 24,
+      "id": "minecraft:dark_oak_planks"
+    },
+    {
+      "count": 64,
+      "Slot": 25,
+      "id": "minecraft:dark_oak_planks"
+    },
+    {
+      "count": 1,
+      "Slot": 27,
+      "id": "minecraft:birch_planks"
+    },
+    {
+      "count": 33,
+      "Slot": 29,
+      "id": "farmersdelight:rope_fence"
+    },
+    {
+      "count": 18,
+      "Slot": 30,
+      "components": {
+        "domum_ornamentum:texture_data": {
+          "minecraft:block/oak_planks": "minecraft:dark_oak_planks",
+          "minecraft:block/dark_oak_planks": "minecraft:glass"
+        }
+      },
+      "id": "domum_ornamentum:blockpaperwall"
+    },
+    {
+      "count": 3,
+      "Slot": 31,
+      "id": "minecraft:glass_pane"
+    },
+    {
+      "count": 3,
+      "Slot": 33,
+      "id": "minecraft:stone_brick_stairs"
+    },
+    {
+      "count": 1,
+      "Slot": 35,
+      "id": "minecraft:water_bucket"
+    },
+    {
+      "count": 50,
+      "Slot": 37,
+      "id": "minecraft:stone_bricks"
+    },
+    {
+      "count": 64,
+      "Slot": 38,
+      "id": "minecraft:coal"
+    },
+    {
+      "count": 11,
+      "Slot": 39,
+      "id": "minecraft:birch_log"
+    },
+    {
+      "count": 6,
+      "Slot": 42,
+      "id": "minecraft:andesite"
+    },
+    {
+      "count": 22,
+      "Slot": 43,
+      "id": "minecraft:gravel"
+    },
+    {
+      "count": 4,
+      "Slot": 51,
+      "id": "minecraft:white_stained_glass_pane"
+    },
+    {
+      "count": 13,
+      "Slot": 53,
+      "id": "minecraft:pumpkin"
+    },
+    {
+      "count": 28,
+      "Slot": 54,
+      "components": {
+        "domum_ornamentum:texture_data": {
+          "minecraft:block/oak_planks": "minecraft:spruce_planks",
+          "minecraft:block/dark_oak_planks": "minecraft:glass"
+        }
+      },
+      "id": "domum_ornamentum:blockpaperwall"
+    },
+    {
+      "count": 2,
+      "Slot": 55,
+      "id": "minecraft:white_carpet"
+    },
+    {
+      "count": 37,
+      "Slot": 56,
+      "id": "minecraft:stone_brick_slab"
+    },
+    {
+      "count": 1,
+      "Slot": 58,
+      "id": "minecraft:stone_slab"
+    },
+    {
+      "count": 64,
+      "Slot": 59,
+      "id": "minecraft:torch"
+    },
+    {
+      "count": 1,
+      "Slot": 61,
+      "id": "minecolonies:blockhutguardtower"
+    },
+    {
+      "count": 1,
+      "Slot": 62,
+      "id": "minecraft:white_bed"
+    },
+    {
+      "count": 64,
+      "Slot": 64,
+      "id": "minecraft:torch"
+    },
+    {
+      "count": 3,
+      "Slot": 66,
+      "id": "minecraft:bone_meal"
+    },
+    {
+      "count": 4,
+      "Slot": 74,
+      "components": {
+        "domum_ornamentum:texture_data": {
+          "minecraft:block/oak_planks": "minecraft:cobblestone"
+        },
+        "minecraft:block_state": {
+          "type": "boss"
+        }
+      },
+      "id": "domum_ornamentum:panel"
+    },
+    {
+      "count": 1,
+      "Slot": 76,
+      "id": "minecraft:black_carpet"
+    },
+    {
+      "count": 64,
+      "Slot": 84,
+      "id": "minecraft:jungle_log"
+    },
+    {
+      "count": 1,
+      "Slot": 86,
+      "id": "minecraft:oak_door"
+    },
+    {
+      "count": 31,
+      "Slot": 88,
+      "id": "minecraft:oak_slab"
+    },
+    {
+      "count": 64,
+      "Slot": 96,
+      "id": "minecraft:cobblestone"
+    },
+    {
+      "count": 64,
+      "Slot": 97,
+      "id": "minecraft:cobblestone"
+    },
+    {
+      "count": 64,
+      "Slot": 98,
+      "id": "minecraft:cobblestone"
+    },
+    {
+      "count": 1,
+      "Slot": 99,
+      "id": "minecraft:stone_pickaxe"
+    },
+    {
+      "count": 64,
+      "Slot": 100,
+      "id": "minecraft:cobblestone"
+    },
+    {
+      "count": 64,
+      "Slot": 101,
+      "id": "minecraft:cobblestone"
+    },
+    {
+      "count": 1,
+      "Slot": 89,
+      "id": "waystones:waystone"
+    },
+    {
+      "count": 1,
+      "Slot": 85,
+      "components": {
+        "minecraft:damage": 6
+      },
+      "id": "minecraft:stone_pickaxe"
+    },
+    {
+      "count": 64,
+      "Slot": 71,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 78,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 79,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 80,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 81,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 82,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 83,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 90,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 91,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 92,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 93,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 94,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 95,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 102,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 103,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 104,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 105,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 107,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 106,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 56,
+      "Slot": 72,
+      "id": "minecraft:arrow"
+    },
+    {
+      "count": 1,
+      "Slot": 75,
+      "components": {
+        "minecraft:enchantments": {
+          "levels": {
+            "minecraft:power": 3,
+            "minecraft:flame": 1,
+            "minecraft:unbreaking": 3
+          }
+        },
+        "minecraft:damage": 64
+      },
+      "id": "minecraft:bow"
+    },
+    {
+      "count": 64,
+      "Slot": 2,
+      "id": "minecraft:coarse_dirt"
+    },
+    {
+      "count": 28,
+      "Slot": 48,
+      "id": "minecraft:coarse_dirt"
+    },
+    {
+      "count": 4,
+      "Slot": 17,
+      "id": "minecraft:hay_block"
+    },
+    {
+      "count": 35,
+      "Slot": 1,
+      "id": "minecraft:spruce_stairs"
+    },
+    {
+      "count": 6,
+      "Slot": 28,
+      "id": "minecraft:ladder"
+    },
+    {
+      "count": 1,
+      "Slot": 40,
+      "id": "minecraft:spruce_door"
+    },
+    {
+      "count": 20,
+      "Slot": 3,
+      "id": "minecraft:iron_nugget"
+    },
+    {
+      "count": 40,
+      "Slot": 10,
+      "id": "minecraft:iron_ingot"
+    },
+    {
+      "count": 6,
+      "Slot": 49,
+      "id": "minecraft:spruce_fence"
+    },
+    {
+      "count": 1,
+      "Slot": 46,
+      "id": "domum_ornamentum:architectscutter"
+    },
+    {
+      "count": 13,
+      "Slot": 34,
+      "id": "minecraft:glass"
+    },
+    {
+      "count": 2,
+      "Slot": 5,
+      "id": "minecraft:oak_planks"
+    },
+    {
+      "count": 46,
+      "Slot": 45,
+      "id": "minecraft:oak_log"
+    },
+    {
+      "count": 3,
+      "Slot": 57,
+      "id": "minecraft:oak_trapdoor"
+    },
+    {
+      "count": 1,
+      "Slot": 4,
+      "components": {
+        "domum_ornamentum:texture_data": {
+          "minecraft:block/oak_planks": "minecraft:cobblestone"
+        },
+        "minecraft:block_state": {
+          "type": "full"
+        }
+      },
+      "id": "domum_ornamentum:panel"
+    },
+    {
+      "count": 61,
+      "Slot": 16,
+      "id": "minecraft:cobblestone_wall"
+    },
+    {
+      "count": 4,
+      "Slot": 26,
+      "id": "minecraft:cobblestone_slab"
+    },
+    {
+      "count": 64,
+      "Slot": 41,
+      "id": "minecraft:cobblestone"
+    },
+    {
+      "count": 21,
+      "Slot": 44,
+      "id": "minecraft:cobblestone"
+    },
+    {
+      "count": 4,
+      "Slot": 52,
+      "id": "minecraft:cobblestone_stairs"
+    },
+    {
+      "count": 13,
+      "Slot": 7,
+      "id": "minecraft:spruce_slab"
+    },
+    {
+      "count": 57,
+      "Slot": 8,
+      "id": "minecraft:jungle_log"
+    },
+    {
+      "count": 19,
+      "Slot": 12,
+      "id": "minecraft:dark_oak_slab"
+    },
+    {
+      "count": 64,
+      "Slot": 13,
+      "id": "minecraft:dark_oak_planks"
+    },
+    {
+      "count": 60,
+      "Slot": 36,
+      "id": "minecraft:dark_oak_planks"
+    },
+    {
+      "count": 1,
+      "Slot": 73,
+      "id": "minecraft:spruce_trapdoor"
+    },
+    {
+      "count": 39,
+      "Slot": 60,
+      "id": "minecraft:white_dye"
+    },
+    {
+      "count": 30,
+      "Slot": 19,
+      "id": "minecraft:coal"
+    },
+    {
+      "count": 22,
+      "Slot": 32,
+      "id": "minecraft:stick"
+    }
+  ]
+}

@@ -1,0 +1,380 @@
+{
+  "Size": 81,
+  "Items": [
+    {
+      "count": 1,
+      "Slot": 0,
+      "id": "pamhc2foodcore:juiceritem"
+    },
+    {
+      "count": 1,
+      "Slot": 1,
+      "components": {
+        "minecraft:damage": 1
+      },
+      "id": "minecraft:iron_pickaxe"
+    },
+    {
+      "count": 32,
+      "Slot": 3,
+      "id": "minecolonies:durum"
+    },
+    {
+      "count": 7,
+      "Slot": 4,
+      "id": "minecraft:gold_nugget"
+    },
+    {
+      "count": 64,
+      "Slot": 5,
+      "id": "minecraft:beetroot"
+    },
+    {
+      "count": 28,
+      "Slot": 6,
+      "id": "minecraft:poppy"
+    },
+    {
+      "count": 6,
+      "Slot": 7,
+      "id": "minecraft:egg"
+    },
+    {
+      "count": 1,
+      "Slot": 9,
+      "id": "pamhc2crops:cloudberryitem"
+    },
+    {
+      "count": 64,
+      "Slot": 11,
+      "id": "minecraft:torch"
+    },
+    {
+      "count": 11,
+      "Slot": 12,
+      "id": "minecraft:oxeye_daisy"
+    },
+    {
+      "count": 6,
+      "Slot": 15,
+      "id": "minecraft:birch_sapling"
+    },
+    {
+      "count": 36,
+      "Slot": 16,
+      "id": "minecraft:leather"
+    },
+    {
+      "count": 19,
+      "Slot": 17,
+      "id": "minecraft:jungle_log"
+    },
+    {
+      "count": 1,
+      "Slot": 18,
+      "components": {
+        "minecraft:damage": 50
+      },
+      "id": "minecraft:leather_boots"
+    },
+    {
+      "count": 1,
+      "Slot": 20,
+      "components": {
+        "minecraft:instrument": "minecraft:feel_goat_horn"
+      },
+      "id": "minecraft:goat_horn"
+    },
+    {
+      "count": 1,
+      "Slot": 21,
+      "id": "minecolonies:build_goggles"
+    },
+    {
+      "count": 4,
+      "Slot": 22,
+      "id": "minecolonies:blockhutfield"
+    },
+    {
+      "count": 20,
+      "Slot": 23,
+      "id": "minecraft:flint"
+    },
+    {
+      "count": 64,
+      "Slot": 24,
+      "id": "minecraft:potato"
+    },
+    {
+      "count": 56,
+      "Slot": 25,
+      "id": "minecraft:oak_log"
+    },
+    {
+      "count": 64,
+      "Slot": 26,
+      "id": "minecraft:dark_oak_sapling"
+    },
+    {
+      "count": 1,
+      "Slot": 27,
+      "components": {
+        "minecraft:damage": 48
+      },
+      "id": "minecraft:stone_axe"
+    },
+    {
+      "count": 1,
+      "Slot": 28,
+      "components": {
+        "minecraft:damage": 15
+      },
+      "id": "minecraft:flint_and_steel"
+    },
+    {
+      "count": 33,
+      "Slot": 29,
+      "id": "minecraft:honeycomb"
+    },
+    {
+      "count": 46,
+      "Slot": 30,
+      "id": "minecraft:arrow"
+    },
+    {
+      "count": 64,
+      "Slot": 31,
+      "id": "minecraft:beetroot"
+    },
+    {
+      "count": 6,
+      "Slot": 32,
+      "id": "minecraft:wheat"
+    },
+    {
+      "count": 10,
+      "Slot": 33,
+      "id": "minecolonies:onion"
+    },
+    {
+      "count": 64,
+      "Slot": 34,
+      "id": "minecraft:carrot"
+    },
+    {
+      "count": 6,
+      "Slot": 35,
+      "id": "minecraft:cornflower"
+    },
+    {
+      "count": 1,
+      "Slot": 36,
+      "id": "immersive_armors:steampunk_leggings"
+    },
+    {
+      "count": 1,
+      "Slot": 37,
+      "id": "immersive_armors:steampunk_boots"
+    },
+    {
+      "count": 4,
+      "Slot": 38,
+      "id": "ferdinandsflowers:orange_gladiola"
+    },
+    {
+      "count": 8,
+      "Slot": 39,
+      "id": "minecolonies:garlic"
+    },
+    {
+      "count": 10,
+      "Slot": 40,
+      "id": "ferdinandsflowers:magenta_larkspur"
+    },
+    {
+      "count": 16,
+      "Slot": 41,
+      "id": "minecolonies:eggplant"
+    },
+    {
+      "count": 3,
+      "Slot": 42,
+      "id": "minecraft:oak_sapling"
+    },
+    {
+      "count": 1,
+      "Slot": 43,
+      "id": "minecolonies:bell_pepper"
+    },
+    {
+      "count": 15,
+      "Slot": 44,
+      "id": "minecolonies:mint"
+    },
+    {
+      "count": 9,
+      "Slot": 46,
+      "id": "minecraft:beef"
+    },
+    {
+      "count": 3,
+      "Slot": 47,
+      "id": "minecolonies:corn"
+    },
+    {
+      "count": 64,
+      "Slot": 48,
+      "id": "minecraft:torch"
+    },
+    {
+      "count": 64,
+      "Slot": 54,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 55,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 56,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 57,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 58,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 59,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 60,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 63,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 64,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 65,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 66,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 67,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 68,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 69,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 72,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 73,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 74,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 75,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 76,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 77,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 78,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 80,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 79,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 19,
+      "Slot": 51,
+      "id": "farmersdelight:rope_fence"
+    },
+    {
+      "count": 52,
+      "Slot": 45,
+      "id": "minecraft:apple"
+    },
+    {
+      "count": 11,
+      "Slot": 2,
+      "id": "pamhc2trees:mangoitem"
+    },
+    {
+      "count": 6,
+      "Slot": 52,
+      "id": "pamhc2trees:passionfruititem"
+    },
+    {
+      "count": 23,
+      "Slot": 53,
+      "id": "pamhc2trees:cherryitem"
+    },
+    {
+      "count": 56,
+      "Slot": 19,
+      "id": "minecraft:dandelion"
+    },
+    {
+      "count": 12,
+      "Slot": 8,
+      "id": "minecraft:beetroot"
+    }
+  ]
+}

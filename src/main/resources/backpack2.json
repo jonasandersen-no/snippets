@@ -1,0 +1,130 @@
+{
+  "Size": 54,
+  "Items": [
+    {
+      "count": 64,
+      "Slot": 0,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 1,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 2,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 3,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 4,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 5,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 6,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 7,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 8,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 9,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 10,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 11,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 12,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 13,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 14,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 15,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 16,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 17,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 18,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 19,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 20,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 21,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 22,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 64,
+      "Slot": 23,
+      "id": "minecraft:dirt"
+    },
+    {
+      "count": 32,
+      "Slot": 24,
+      "id": "minecraft:dirt"
+    }
+  ]
+}
